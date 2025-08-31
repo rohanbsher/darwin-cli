@@ -1,0 +1,43 @@
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Project specific
+*.log
+tmp/
+temp/
+test_*
+!test_darwin*.py
+
+# Documentation drafts
+*.draft.md
+PROJECT_*.md
+LAUNCH_*.md
+MASTER_*.md
+MVP_*.md
+PRE_*.md
+IMPLEMENTATION_*.md
+DEPLOYMENT_*.md
+FEATURE_*.md
